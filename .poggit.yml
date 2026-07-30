@@ -1,0 +1,7 @@
+projects:
+  NightVisionPlus:
+    path: ""
+    model: default
+    icon: ""
+    lint: false
+    compressBuilds: false

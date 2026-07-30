@@ -1,0 +1,19 @@
+name: NightVisionPlus
+version: 1.0.0
+api: 5.0.0
+main: haedarXD\NightVisionPlus\Main
+author: haedarXD
+description: Toggle night vision with a simple command
+website: https://github.com/PM-haedarXD/NightVisionPlus
+
+commands:
+  nightvision:
+    description: Toggle night vision on/off
+    usage: "/nightvision <on|off>"
+    aliases: [nv]
+    permission: nightvisionplus.use
+
+permissions:
+  nightvisionplus.use:
+    description: Allows using /nightvision
+    default: true
